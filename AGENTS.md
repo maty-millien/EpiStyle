@@ -1,6 +1,6 @@
 # AGENTS.md
 
-EpiStyle is a VS Code extension that runs Epitech's coding style checker (epiclang with the Banana plugin) on save, either from a local install or in a Docker image built from Epitech's PPA. It's written in TypeScript and built with Vite+.
+EpiStyle is a VS Code extension that runs Epitech's coding style checker (epiclang with the Banana plugin) on save, either from a local install or in a Docker image built from Epitech's PPA. It's written in TypeScript and built with tsdown.
 
 ## Rules
 

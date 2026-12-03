@@ -1,5 +1,5 @@
 {
-  "include": ["src/**/*.ts", "vite.config.ts"],
+  "include": ["src/**/*.ts", "tsdown.config.ts"],
   "compilerOptions": {
     "target": "ES2024",
     "module": "ESNext",

@@ -1,0 +1,54 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "categories": {
+    "correctness": "error",
+    "perf": "error",
+    "suspicious": "error"
+  },
+  "options": {
+    "reportUnusedDisableDirectives": "error",
+    "typeAware": true
+  },
+  "plugins": ["typescript", "unicorn", "oxc", "import", "node"],
+  "rules": {
+    "import/no-cycle": "error",
+    "import/no-duplicates": "error",
+    "typescript/switch-exhaustiveness-check": "error",
+    "typescript/no-misused-promises": "error",
+    "typescript/only-throw-error": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/no-non-null-assertion": "error",
+    "typescript/ban-ts-comment": "error",
+    "typescript/no-unsafe-argument": "error",
+    "typescript/no-unsafe-assignment": "error",
+    "typescript/no-unsafe-call": "error",
+    "typescript/no-unsafe-member-access": "error",
+    "typescript/no-unsafe-return": "error",
+    "eslint/no-else-return": "error",
+    "eslint/no-lonely-if": "error",
+    "eslint/no-useless-return": "error",
+    "eslint/object-shorthand": "error",
+    "eslint/prefer-template": "error",
+    "eslint/arrow-body-style": "error",
+    "eslint/logical-assignment-operators": "error",
+    "eslint/no-useless-computed-key": "error",
+    "eslint/operator-assignment": "error",
+    "typescript/prefer-optional-chain": "error",
+    "typescript/dot-notation": "error",
+    "typescript/prefer-includes": "error",
+    "typescript/prefer-find": "error",
+    "typescript/no-inferrable-types": "error",
+    "unicorn/no-useless-undefined": [
+      "error",
+      {
+        "checkArguments": false
+      }
+    ],
+    "unicorn/prefer-at": "error",
+    "unicorn/prefer-logical-operator-over-ternary": "error",
+    "unicorn/prefer-math-min-max": "error",
+    "unicorn/prefer-array-some": "error",
+    "import/no-unassigned-import": "error",
+    "typescript/consistent-return": "off"
+  }
+}
